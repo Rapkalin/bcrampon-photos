@@ -5,7 +5,10 @@
 * [1.3 - backlog](#backlog)
 
 ### <a name="changelog"></a> >>> 1.1 - Change log
-#### => Tag 1.2.1 (current) / 2026.12.25
+#### => Tag 1.2.2 (current) / 2026.12.27
+- [Fix] Site down (HTTP 500): the server runs PHP 8.1 while composer.json required 8.5. Accept PHP 8.1 again, and install with PHP 8.1 in the CI so that a dependency too recent for the server stops the deployment
+
+#### => Tag 1.2.1 / 2026.12.25
 - [Evol] CI sends the deployed packages to Yojimo (vulnerability watch) after each production deployment
 
 #### => Tag 1.2.0 / 2026.10.23
@@ -27,7 +30,7 @@
 - [BCRPM-1] Update Wordpress core to 7.0.0
 
 ### <a name="next-release"></a> >>> 1.2- Next release to come
-#### => Tag 1.2.2
+#### => Tag 1.2.3
 - [Evol] xxx
 
 ### <a name="backlog"></a> >>> 1.3- Backlog
